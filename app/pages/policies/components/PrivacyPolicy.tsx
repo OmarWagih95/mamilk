@@ -44,7 +44,8 @@ const PrivacyPolicy = ({selectedTab ,setSelectedTab}:{selectedTab:string,setSele
 
         <div>
             <h2 className="font-bold text-xl">5. Your Rights</h2>
-            <p>You have the right to access, correct, or delete your personal information. If you would like to exercise any of these rights, please contact us through our WhatsApp number: 002 0 108071 2423.</p>
+            <p>You have the right to access, correct, or delete your personal information. If you would like to exercise any of these rights, please contact us at Mamilk-cs@hotmail.com.</p>
+            {/* <p>You have the right to access, correct, or delete your personal information. If you would like to exercise any of these rights, please contact us through our WhatsApp number: 002 0 108071 2423.</p> */}
         </div>
 
         <div>
@@ -56,7 +57,7 @@ const PrivacyPolicy = ({selectedTab ,setSelectedTab}:{selectedTab:string,setSele
             <h2 className="font-bold text-xl">7. Contact Us</h2>
             <p>If you have any questions or concerns about this Privacy Policy or our data practices, please contact us at:</p>
             <p>Email: Mamilk-cs@hotmail.com</p>
-            <p>WhatsApp Number: 002 0 108071 2423</p>
+            {/* <p>WhatsApp Number: 002 0 108071 2423</p> */}
         </div>
     </div>
     )

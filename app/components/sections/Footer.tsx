@@ -124,7 +124,7 @@ const Footer = () => {
                   INSTAGRAM
                 </Link>
               </li>
-              <li>
+              {/* <li>
                 <Link
                   target="#"
                   href="https://wa.me/201080712423?text=Hello%2C%20I%20am%20interested%20in%20your%20products
@@ -133,7 +133,7 @@ const Footer = () => {
                 >
                   WHATSAPP
                 </Link>
-              </li>
+              </li> */}
             </ul>
           </div>
 

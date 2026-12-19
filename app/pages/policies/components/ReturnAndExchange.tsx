@@ -19,7 +19,7 @@ const ReturnAndExchange = ({selectedTab, setSelectedTab}: {selectedTab: string, 
         <div>
           <h2 className="font-bold text-xl">2. How to Return or Exchange an Item</h2>
           <ul className="list-disc pl-6">
-            <li>Contact our customer service team at <strong>Mamilk-cs@hotmail.com</strong> or WhatsApp <strong>002 0 108071 2423</strong> with your order number, reason for return/exchange, and details of the product.</li>
+            <li>Contact our customer service team at <strong>Mamilk-cs@hotmail.com</strong>{/* or WhatsApp <strong>002 0 108071 2423</strong>*/} with your order number, reason for return/exchange, and details of the product.</li>
             <li>If the return is approved, you will receive a confirmation text and instructions on how to send the product back.</li>
             <li>Return shipping costs are the responsibility of the customer unless the return is due to an error on our part (e.g., damaged or incorrect items).</li>
             <li>Please pack the product securely in its original packaging to prevent damage during return shipping.</li>
@@ -48,7 +48,7 @@ const ReturnAndExchange = ({selectedTab, setSelectedTab}: {selectedTab: string, 
         <div>
           <h2 className="font-bold text-xl">5. Damaged or Defective Items</h2>
           <ul className="list-disc pl-6">
-            <li>If you receive a damaged or defective product, contact us immediately at <strong>Mamilk-cs@hotmail.com</strong> or WhatsApp <strong>002 0 108071 2423</strong>.</li>
+            <li>If you receive a damaged or defective product, contact us immediately at <strong>Mamilk-cs@hotmail.com</strong>{/* or WhatsApp <strong>002 0 108071 2423</strong>*/}.</li>
             <li>We may request photos or other details about the issue before processing a return or exchange.</li>
             <li>If we determine that the product is defective, we will cover the return shipping costs and offer a full refund or replacement.</li>
           </ul>
@@ -59,7 +59,7 @@ const ReturnAndExchange = ({selectedTab, setSelectedTab}: {selectedTab: string, 
           <p>For any questions or assistance regarding our return and exchange policy, please reach out to us:</p>
           <ul className="list-disc pl-6">
             <li>Email: <strong>Mamilk-cs@hotmail.com</strong></li>
-            <li>WhatsApp: <strong>002 0 108071 2423</strong></li>
+            {/* <li>WhatsApp: <strong>002 0 108071 2423</strong></li> */}
           </ul>
         </div>
       </div>

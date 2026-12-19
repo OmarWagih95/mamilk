@@ -69,7 +69,7 @@ const TermsAndConditions = ({selectedTab ,setSelectedTab}:{selectedTab:string,se
           <h2 className="font-bold text-xl">12. Contact Information</h2>
           <p>If you have any questions or concerns about these Terms and Conditions, please contact us at:</p>
           <p>Email: Mamilk-cs@hotmail.com</p>
-          <p>Phone: 002 0 108 0712423</p>
+          {/* <p>Phone: 002 0 108 0712423</p> */}
         </div>
       </div>
     )
